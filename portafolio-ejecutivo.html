@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio Ejecutivo | Voltaicos Ingeniería</title>
+    <meta name="description"
+        content="Portafolio ejecutivo de Voltaicos Ingeniería: soluciones de ingeniería eléctrica aplicada al detalle, energías renovables y automatización.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Public+Sans:wght@400;500;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Favicons -->
+    <link rel="apple-touch-icon" sizes="57x57" href="/favicon/apple-icon-57x57.png">
+    <link rel="apple-touch-icon" sizes="60x60" href="/favicon/apple-icon-60x60.png">
+    <link rel="apple-touch-icon" sizes="72x72" href="/favicon/apple-icon-72x72.png">
+    <link rel="apple-touch-icon" sizes="76x76" href="/favicon/apple-icon-76x76.png">
+    <link rel="apple-touch-icon" sizes="114x114" href="/favicon/apple-icon-114x114.png">
+    <link rel="apple-touch-icon" sizes="120x120" href="/favicon/apple-icon-120x120.png">
+    <link rel="apple-touch-icon" sizes="144x144" href="/favicon/apple-icon-144x144.png">
+    <link rel="apple-touch-icon" sizes="152x152" href="/favicon/apple-icon-152x152.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-icon-180x180.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="/favicon/android-icon-192x192.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="96x96" href="/favicon/favicon-96x96.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon/favicon-16x16.png">
+    <link rel="manifest" href="/favicon/manifest.json">
+    <meta name="msapplication-TileColor" content="#ffffff">
+    <meta name="msapplication-TileImage" content="/favicon/ms-icon-144x144.png">
+    <meta name="theme-color" content="#31333b">
+
+    <!-- Open Graph / Facebook / LinkedIn -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://voltaicosingenieria.com/portafolio-ejecutivo.html">
+    <meta property="og:title" content="Portafolio Ejecutivo | Voltaicos Ingeniería">
+    <meta property="og:description"
+        content="Catálogo de servicios y soluciones de ingeniería eléctrica especializada. Energía segura y confiable.">
+    <meta property="og:image" content="https://voltaicosingenieria.com/favicon/favicon-256x256.png">
+    <style>
+        :root {
+            --bg-primary: #050a18;
+            --bg-secondary: #101a36;
+            --accent: #f5b041;
+            --accent-soft: #ffde96;
+            --text-main: #f5f7fb;
+            --text-muted: #94a3c4;
+            --card-bg: rgba(14, 23, 46, 0.8);
+            --border: rgba(255, 255, 255, 0.08);
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            font-family: "Public Sans", "Space Grotesk", sans-serif;
+            color: var(--text-main);
+            background: radial-gradient(circle at 20% 20%, rgba(245, 176, 65, 0.25), transparent 45%),
+                radial-gradient(circle at 80% 0%, rgba(255, 255, 255, 0.15), transparent 35%),
+                linear-gradient(135deg, var(--bg-primary), #0c1428 55%, var(--bg-secondary));
+            padding-bottom: 3rem;
+            -webkit-print-color-adjust: exact;
+            print-color-adjust: exact;
+        }
+
+        body::before {
+            content: "";
+            position: fixed;
+            inset: 0;
+            background: url('data:image/svg+xml,%3Csvg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="rgba(255,255,255,0.05)"%3E%3Cpath d="M0 50h200M0 150h200M50 0v200M150 0v200"/%3E%3C/svg%3E');
+            opacity: 0.7;
+            pointer-events: none;
+        }
+
+        .page {
+            position: relative;
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 2.5rem clamp(1.5rem, 5vw, 3rem);
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 4.5rem;
+        }
+
+        .brand {
+            display: inline-flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            gap: clamp(1.4rem, 4vw, 2rem);
+            padding: clamp(2rem, 4vw, 3rem) clamp(2.4rem, 5vw, 3.6rem);
+            border-radius: 40px;
+            background: linear-gradient(140deg, rgba(8, 14, 33, 0.97), rgba(4, 7, 18, 0.9));
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            box-shadow: 0 35px 90px rgba(0, 0, 0, 0.55);
+            max-width: 580px;
+            width: 100%;
+        }
+
+        .brand img {
+            width: clamp(140px, 16vw, 220px);
+            height: clamp(140px, 16vw, 220px);
+            object-fit: cover;
+            border-radius: 32px;
+            border: none;
+            background: none;
+            padding: 0;
+            box-shadow: 0 25px 70px rgba(0, 0, 0, 0.55);
+        }
+
+        .brand h1 {
+            font-family: "Space Grotesk", sans-serif;
+            font-size: clamp(3rem, 9vw, 4.6rem);
+            letter-spacing: 0.16em;
+            margin: 0;
+        }
+
+        .brand span {
+            color: var(--accent);
+        }
+
+        .tagline {
+            font-family: "Space Grotesk", sans-serif;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            font-size: 0.85rem;
+            color: var(--accent-soft);
+        }
+
+        h1 {
+            font-family: "Space Grotesk", sans-serif;
+            font-size: clamp(2rem, 5vw, 3rem);
+            margin: 0.4rem 0 0;
+        }
+
+        h2.portfolio-title {
+            font-size: clamp(1.8rem, 5vw, 2.8rem);
+            font-weight: 600;
+            letter-spacing: 0.22em;
+            text-transform: uppercase;
+            color: var(--text-main);
+            margin: 2.25rem 0 0;
+            display: block;
+            text-align: center;
+        }
+
+        .glass {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 20px;
+            padding: clamp(1.5rem, 3vw, 2.5rem);
+            backdrop-filter: blur(18px);
+            box-shadow: 0 25px 60px rgba(0, 0, 0, 0.35);
+        }
+
+        .page section+section {
+            margin-top: clamp(3.5rem, 5vw, 5.2rem);
+        }
+
+        .intro {
+            margin-top: 5rem;
+        }
+
+        .intro p {
+            color: var(--text-muted);
+            line-height: 1.7;
+            margin-bottom: 1rem;
+        }
+
+        .divider {
+            width: 80px;
+            height: 3px;
+            background: var(--accent);
+            margin: 1.5rem auto;
+        }
+
+        .services-section {
+            margin-top: 6.5rem;
+        }
+
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 1.2rem;
+            margin-top: 1.5rem;
+        }
+
+        .card {
+            padding: 1.4rem;
+            border-radius: 16px;
+            border: 1px solid var(--border);
+            background: rgba(10, 16, 33, 0.85);
+            display: flex;
+            flex-direction: column;
+            gap: 0.8rem;
+            transition: transform 0.25s ease, border-color 0.25s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-6px);
+            border-color: rgba(245, 176, 65, 0.4);
+        }
+
+        .card-icon {
+            width: 32px;
+            height: 32px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 10px;
+            border: 1px solid rgba(245, 176, 65, 0.3);
+            color: var(--accent);
+            align-self: flex-start;
+        }
+
+        .card-icon svg {
+            width: 18px;
+            height: 18px;
+            stroke: currentColor;
+            fill: none;
+            stroke-width: 1.6;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+        }
+
+        .card h3 {
+            font-family: "Space Grotesk", sans-serif;
+            margin: 0;
+            font-size: 1.05rem;
+        }
+
+        .card p {
+            margin: 0;
+            color: var(--text-muted);
+            line-height: 1.6;
+            font-size: 0.95rem;
+        }
+
+        .values-section {
+            margin-top: 7rem;
+        }
+
+        .value-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 1rem;
+            margin-top: 1.5rem;
+        }
+
+        .value {
+            padding: 1rem 1.2rem;
+            border-radius: 14px;
+            border: 1px dashed rgba(245, 176, 65, 0.5);
+            background: rgba(16, 26, 54, 0.9);
+            font-weight: 500;
+        }
+
+        .contact {
+            text-align: center;
+            margin-top: 5rem;
+            padding: 2rem 1.5rem;
+        }
+
+        .contact a {
+            color: var(--accent);
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 2rem;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+
+        @media print {
+            .page {
+                padding: 2cm 2.2cm;
+            }
+
+            header {
+                page-break-after: avoid;
+            }
+
+            .intro {
+                page-break-after: avoid;
+                margin-top: 5cm;
+            }
+
+            .services-section {
+                page-break-before: always;
+                margin-top: 4cm;
+            }
+
+            .values-section {
+                page-break-before: always;
+                margin-top: 4cm;
+            }
+
+            .contact {
+                margin-top: 2.5cm;
+                page-break-after: avoid;
+            }
+        }
+
+        @media (max-width: 640px) {
+            .page {
+                padding: 2rem 1.2rem;
+            }
+
+            .brand {
+                flex-direction: column;
+                padding: 1.8rem;
+                border-radius: 28px;
+            }
+
+            .brand img {
+                width: 200px;
+                height: 200px;
+            }
+
+            .brand h1 {
+                font-size: 2.4rem;
+                text-align: center;
+            }
+
+            h2.portfolio-title {
+                font-size: 1.4rem;
+                letter-spacing: 0.1em;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="page">
+        <header>
+            <p class="tagline">Energía que conecta, energía que transforma.</p>
+            <div class="brand">
+                <img src="documentos/voltaicos.jpeg" alt="Voltaicos Ingeniería">
+                <h1>VOLTAICOS <span>INGENIERÍA</span></h1>
+            </div>
+            <h2 class="portfolio-title">Portafolio Ejecutivo de Servicios</h2>
+            <div class="divider"></div>
+        </header>
+
+        <section class="intro glass">
+            <p>Somos una empresa líder especializada en ingeniería eléctrica aplicada al detalle, dedicada al diseño,
+                montaje y puesta en marcha de sistemas eléctricos de alta confiabilidad.</p>
+            <p>Nuestro compromiso es garantizar soluciones seguras, eficientes y estrictamente alineadas con la
+                normativa técnica vigente (RETIE/NTC/IEC), brindando respaldo técnico integral para proyectos
+                residenciales, comerciales e industriales de gran envergadura.</p>
+        </section>
+
+        <section class="services-section glass">
+            <h3
+                style="margin-top:0; font-family:'Space Grotesk',sans-serif; letter-spacing:0.08em; text-transform:uppercase; color:var(--accent-soft);">
+                Nuestros Servicios</h3>
+            <div class="cards-grid">
+                <article class="card">
+                    <span class="card-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M13 2 6 13h4l-1 9 9-13h-4z" />
+                        </svg>
+                    </span>
+                    <h3>Redes Eléctricas</h3>
+                    <p>Diseño e instalación de redes en baja y media tensión para proyectos residenciales, comerciales e
+                        industriales bajo RETIE, NTC e IEC.</p>
+                </article>
+                <article class="card">
+                    <span class="card-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24">
+                            <rect x="5" y="4" width="14" height="16" rx="1" />
+                            <path d="M5 10h14M12 10v5m-3 3h6" />
+                        </svg>
+                    </span>
+                    <h3>Ambientes Especiales</h3>
+                    <p>Soluciones eléctricas para hospitales, cuartos técnicos e infraestructura crítica con condiciones
+                        operativas exigentes.</p>
+                </article>
+                <article class="card">
+                    <span class="card-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M4 13c1.5-4 3.5-4 5 0s3.5 4 5 0 3.5-4 5 0" />
+                        </svg>
+                    </span>
+                    <h3>Distribución</h3>
+                    <p>Instalación de transformadores, subestaciones y sistemas de protección y maniobra industrial.</p>
+                </article>
+                <article class="card">
+                    <span class="card-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M5 9 12 5l7 4v4H5z" />
+                            <path d="M4 17h16M4 20h16" />
+                        </svg>
+                    </span>
+                    <h3>Obras Civiles</h3>
+                    <p>Canalizaciones, cuartos eléctricos y cimentaciones técnicas asociadas a la infraestructura
+                        eléctrica.</p>
+                </article>
+                <article class="card">
+                    <span class="card-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24">
+                            <rect x="5" y="5" width="14" height="14" rx="2" />
+                            <rect x="9" y="9" width="6" height="6" rx="1" />
+                        </svg>
+                    </span>
+                    <h3>Automatización</h3>
+                    <p>Integración de tableros de control, PLC y monitoreo para automatización industrial y de
+                        edificios.</p>
+                </article>
+                <article class="card">
+                    <span class="card-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24">
+                            <circle cx="12" cy="12" r="4" />
+                            <path
+                                d="M12 3v2m0 14v2m9-9h-2M5 12H3m15.5-6.5L17 7m-10 10-1.5 1.5m12 0L17 17m-10-10-1.5-1.5" />
+                        </svg>
+                    </span>
+                    <h3>Energía Solar</h3>
+                    <p>Montaje y puesta en marcha de sistemas fotovoltaicos para aplicaciones industriales y
+                        residenciales.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="values-section glass">
+            <h3
+                style="margin-top:0; font-family:'Space Grotesk',sans-serif; letter-spacing:0.08em; text-transform:uppercase; color:var(--accent-soft);">
+                Valor Diferencial</h3>
+            <div class="value-list">
+                <div class="value">Normatividad: Cumplimiento estricto de RETIE, NTC, IEC y NEC.</div>
+                <div class="value">Seguridad: Enfoque prioritario en la seguridad eléctrica de las personas.</div>
+                <div class="value">Personalización: Soluciones diseñadas a la medida de cada proyecto.</div>
+                <div class="value">Eficiencia: Ejecución técnica confiable en tiempos récord.</div>
+            </div>
+        </section>
+
+        <section class="contact glass">
+            <h3 style="margin-top:0; font-family:'Space Grotesk',sans-serif; font-size:1.2rem;">Contáctanos</h3>
+            <p>Correo electrónico: <a
+                    href="mailto:contacto@voltaicosingenieria.com">contacto@voltaicosingenieria.com</a>
+            </p>
+            <p>Síguenos en nuestras redes:</p>
+            <p>LinkedIn: <a href="https://www.linkedin.com/company/voltaicos-ingenieria/">/voltaicos-ingenieria</a></p>
+            <p>Instagram: <a href="https://www.instagram.com/voltaicos.ing/">@voltaicos.ing</a></p>
+        </section>
+
+        <footer>
+            <p>&copy; 2026 Voltaicos Ingeniería. Todos los derechos reservados.</p>
+            <p>Energía segura y confiable alineada con la normativa vigente.</p>
+        </footer>
+    </div>
+</body>
+
+</html>

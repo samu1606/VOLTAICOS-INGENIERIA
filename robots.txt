@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://voltaicosingenieria.com/sitemap.xml
