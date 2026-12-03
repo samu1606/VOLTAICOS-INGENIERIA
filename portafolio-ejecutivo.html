@@ -107,12 +107,12 @@
         .brand img {
             width: clamp(140px, 16vw, 220px);
             height: clamp(140px, 16vw, 220px);
-            object-fit: cover;
-            border-radius: 32px;
+            object-fit: contain;
+            border-radius: 0;
             border: none;
             background: none;
             padding: 0;
-            box-shadow: 0 25px 70px rgba(0, 0, 0, 0.55);
+            filter: drop-shadow(0 18px 34px rgba(0, 0, 0, 0.5));
         }
 
         .brand h1 {
@@ -345,7 +345,7 @@
         <header>
             <p class="tagline">Energía que conecta, energía que transforma.</p>
             <div class="brand">
-                <img src="assets/logo.png" alt="Voltaicos Ingeniería">
+                <img src="assets/logo-mark.png" alt="Voltaicos Ingeniería">
                 <h1>VOLTAICOS <span>INGENIERÍA</span></h1>
             </div>
             <h2 class="portfolio-title">Portafolio Ejecutivo de Servicios</h2>
